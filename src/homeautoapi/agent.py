@@ -15,7 +15,7 @@ class Agent:
     
     def __init__(self, 
                  name: str="Luma", 
-                 model:str= "claude-sonnet-4-6" #openai/gpt-4o"
+                 model:str= "claude-opus-5-5" #openai/gpt-4o"
                  ):
         self.name = name
         self.model = model
